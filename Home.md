@@ -1,1 +1,2 @@
-[Snowplow Event Extractor](Snowplow-Event-Extractor)
+## Our documentation has moved!
+:construction: This documentation can now be found on [the Snowplow documentation site](https://docs.snowplowanalytics.com/docs/modeling-your-data/analytics-sdk/analytics-sdk-net/).
